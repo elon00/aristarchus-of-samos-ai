@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms aristarchus_of_samos_ai_curve_price_nonzero
+#print axioms aristarchus_of_samos_ai_unauthorized_disburse_rejected
+#print axioms aristarchus_of_samos_ai_over_reserve_disburse_rejected
+#print axioms aristarchus_of_samos_ai_disburse_conserves_reserve
+end LeanVerify
